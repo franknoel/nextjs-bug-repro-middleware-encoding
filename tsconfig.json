@@ -1,0 +1,49 @@
+/*
+ * TypeScript Configuration
+ *
+ * @see https://www.totaltypescript.com/tsconfig-cheat-sheet
+ */
+
+{
+  "compilerOptions": {
+    /* Base Options */
+    "target": "es2022",
+    "allowJs": true,
+    "incremental": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "resolveJsonModule": true,
+    "verbatimModuleSyntax": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Strictness */
+    "strict": true,
+
+    /* Transpiling (handled by Next.js) */
+    "noEmit": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+
+    /* JSX and DOM */
+    "jsx": "react-jsx",
+    "lib": ["dom", "dom.iterable", "esnext"],
+
+    /* Paths */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@public/*": ["./public/*"]
+    },
+
+    /* Next.js */
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": ["next-env.d.ts", "src/types/*.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", ".next/dev/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}
